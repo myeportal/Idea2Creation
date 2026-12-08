@@ -3,22 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Our Idea2Creation Model |1. The Self Made Money Plan</title>
+  <title>I2C Verified 5A | Idea2Creation</title>
+  <meta name="description" content="Build AI systems that can sell, settle, and prove every critical action with the I2C Verified 5A framework." />
   <style>
     :root {
       --bg: #07111f;
       --bg-2: #0b1830;
-      --panel: rgba(15, 27, 51, 0.78);
-      --panel-strong: #101c34;
-      --panel-soft: #122341;
+      --panel: rgba(14, 24, 45, 0.84);
+      --panel-soft: rgba(18, 31, 57, 0.74);
       --text: #f8fbff;
-      --muted: #b2bfd8;
-      --line: rgba(255, 255, 255, 0.09);
+      --muted: #b3bfd8;
+      --line: rgba(255, 255, 255, 0.1);
       --primary: #7c3aed;
       --primary-2: #2563eb;
       --accent: #10b981;
-      --gold: #f6cf7a;
-      --shadow: 0 24px 60px rgba(0, 0, 0, 0.34);
+      --gold: #f4d48a;
+      --danger: #f97316;
+      --shadow: 0 28px 60px rgba(0, 0, 0, 0.35);
       --radius-xl: 28px;
       --radius-lg: 22px;
       --radius-md: 16px;
@@ -33,17 +34,31 @@
       line-height: 1.6;
       background:
         radial-gradient(circle at top left, rgba(124, 58, 237, 0.24), transparent 28%),
-        radial-gradient(circle at top right, rgba(37, 99, 235, 0.2), transparent 24%),
-        linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 45%, #07101d 100%);
+        radial-gradient(circle at top right, rgba(37, 99, 235, 0.22), transparent 24%),
+        linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 42%, #050c16 100%);
     }
     a { color: inherit; text-decoration: none; }
-    img { max-width: 100%; display: block; }
+    img, video { max-width: 100%; display: block; }
 
     .container { width: min(var(--max), calc(100% - 32px)); margin: 0 auto; }
-    .section { padding: 84px 0; }
+    .section { padding: 80px 0; }
     .section-tight { padding: 52px 0; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(244, 212, 138, 0.22);
+      background: rgba(244, 212, 138, 0.08);
+      color: var(--gold);
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
     .section-title {
-      font-size: clamp(2rem, 4vw, 3.25rem);
+      font-size: clamp(2rem, 4vw, 3.2rem);
       line-height: 1.04;
       letter-spacing: -0.03em;
       margin-bottom: 14px;
@@ -54,13 +69,13 @@
       margin: 0 auto 34px;
       text-align: center;
       color: var(--muted);
-      font-size: 1.05rem;
+      font-size: 1.04rem;
     }
 
     .header {
       position: sticky;
       top: 0;
-      z-index: 90;
+      z-index: 50;
       backdrop-filter: blur(16px);
       background: rgba(7, 17, 31, 0.72);
       border-bottom: 1px solid var(--line);
@@ -75,7 +90,7 @@
     .brand {
       display: flex;
       flex-direction: column;
-      gap: 3px;
+      gap: 4px;
     }
     .brand strong {
       font-size: 1rem;
@@ -89,88 +104,63 @@
     }
 
     .btn,
-    .btn-secondary {
+    .btn-secondary,
+    .btn-ghost {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 10px;
       border-radius: 999px;
       padding: 14px 22px;
-      font-weight: 700;
+      font-weight: 800;
       transition: transform 0.22s ease, box-shadow 0.22s ease, opacity 0.22s ease;
       cursor: pointer;
+      border: 0;
     }
     .btn:hover,
-    .btn-secondary:hover { transform: translateY(-2px); }
+    .btn-secondary:hover,
+    .btn-ghost:hover { transform: translateY(-2px); }
     .btn {
       color: white;
       background: linear-gradient(135deg, var(--primary), var(--primary-2));
       box-shadow: 0 16px 34px rgba(65, 84, 217, 0.32);
     }
     .btn-secondary {
-      border: 1px solid var(--line);
-      background: rgba(255, 255, 255, 0.04);
       color: var(--text);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--line);
+    }
+    .btn-ghost {
+      color: var(--gold);
+      background: rgba(244, 212, 138, 0.08);
+      border: 1px solid rgba(244, 212, 138, 0.16);
     }
 
-    .hero {
-      padding: 56px 0 48px;
-    }
-    .hero-wrap {
+    .hero { padding: 52px 0 56px; }
+    .hero-grid {
       display: grid;
-      grid-template-columns: 1.06fr 0.94fr;
+      grid-template-columns: 1.08fr 0.92fr;
       gap: 34px;
       align-items: center;
     }
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 8px 14px;
-      border-radius: 999px;
-      border: 1px solid rgba(246, 207, 122, 0.22);
-      background: rgba(246, 207, 122, 0.08);
-      color: var(--gold);
-      font-size: 0.8rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      margin-bottom: 18px;
-    }
     .hero h1 {
-      font-size: clamp(2.7rem, 5vw, 5.4rem);
+      font-size: clamp(2.6rem, 5vw, 5.2rem);
       line-height: 0.98;
       letter-spacing: -0.045em;
-      margin-bottom: 18px;
-      max-width: 720px;
+      margin: 18px 0;
+      max-width: 760px;
     }
-    .hero p.lead {
-      font-size: 1.12rem;
+    .hero .lead {
+      font-size: 1.1rem;
       color: var(--muted);
-      max-width: 700px;
-      margin-bottom: 26px;
-    }
-    .hero-inline-video {
-      overflow: hidden;
-      border-radius: 24px;
-      border: 1px solid var(--line);
-      background: linear-gradient(180deg, rgba(255,255,255,0.055), rgba(255,255,255,0.02));
-      box-shadow: var(--shadow);
-      margin: 0 0 24px;
-      max-width: 720px;
-    }
-    .hero-inline-video video {
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      display: block;
-      object-fit: cover;
-      background: #040812;
+      max-width: 740px;
+      margin-bottom: 24px;
     }
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 14px;
-      margin-bottom: 20px;
+      margin-bottom: 22px;
     }
     .trust-strip {
       display: flex;
@@ -180,112 +170,136 @@
       font-size: 0.95rem;
       margin-bottom: 16px;
     }
-    .timer {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 10px 14px;
-      border-radius: 999px;
-      background: rgba(16, 185, 129, 0.1);
-      border: 1px solid rgba(16, 185, 129, 0.16);
-      color: #d8ffef;
-      font-weight: 700;
-    }
-
-    .hero-visual,
-    .glass,
-    .gallery-card,
+    .hero-note,
+    .alert,
+    .card,
     .feature-card,
-    .pricing-card,
+    .offer-card,
     .faq-item,
-    .guarantee,
-    .closing-box {
+    .closing-box,
+    .video-panel,
+    .proof-panel,
+    .delivery-card,
+    .table-card {
       border: 1px solid var(--line);
       background: linear-gradient(180deg, rgba(255,255,255,0.055), rgba(255,255,255,0.02));
       box-shadow: var(--shadow);
       border-radius: var(--radius-xl);
     }
-
-    .hero-visual {
-      overflow: hidden;
-      position: relative;
-    }
-    .hero-visual img,
-    .hero-visual video {
-      width: 100%;
-      aspect-ratio: 4 / 4.25;
-      object-fit: cover;
-      display: block;
-      background: #040812;
-    }
-    .hero-overlay {
-      position: absolute;
-      inset: auto 18px 18px 18px;
-      padding: 18px;
-      border-radius: 18px;
-      background: rgba(7, 17, 31, 0.7);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      backdrop-filter: blur(14px);
-    }
-    .hero-overlay strong {
-      display: block;
-      font-size: 1.05rem;
-      margin-bottom: 6px;
-    }
-    .hero-overlay p {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .stats-grid,
-    .gallery,
-    .features-grid,
-    .pricing-grid,
-    .outcome-grid {
-      display: grid;
-      gap: 22px;
-    }
-    .stats-grid { grid-template-columns: repeat(3, 1fr); }
-    .gallery { grid-template-columns: repeat(3, 1fr); }
-    .features-grid { grid-template-columns: repeat(3, 1fr); }
-    .outcome-grid { grid-template-columns: 1.12fr 0.88fr; }
-    .pricing-grid { grid-template-columns: repeat(3, 1fr); align-items: stretch; }
-
-    .glass,
+    .hero-note,
+    .alert,
+    .card,
     .feature-card,
-    .pricing-card,
-    .closing-box {
-      padding: 26px;
+    .offer-card,
+    .closing-box,
+    .proof-panel,
+    .delivery-card,
+    .table-card { padding: 26px; }
+
+    .hero-note {
+      display: grid;
+      gap: 12px;
+      background: linear-gradient(140deg, rgba(16,185,129,0.12), rgba(37,99,235,0.08));
     }
-    .glass strong {
-      display: block;
-      margin-bottom: 8px;
-      font-size: 1.06rem;
+    .hero-note ul,
+    .proof-list,
+    .offer-card ul,
+    .delivery-card ul,
+    .framework-list,
+    .faq-answer ul,
+    .summary-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      padding: 0;
+      margin: 0;
     }
-    .glass p,
-    .feature-card p,
-    .feature-card li,
-    .pricing-card p,
-    .pricing-card li,
-    .closing-box p,
-    .faq-answer,
-    .outcome-list li {
-      color: var(--muted);
+    .hero-note li::before,
+    .proof-list li::before,
+    .offer-card li::before,
+    .delivery-card li::before,
+    .framework-list li::before,
+    .summary-list li::before {
+      content: "✓";
+      color: var(--accent);
+      font-weight: 900;
+      margin-right: 10px;
     }
 
-    .gallery-card { overflow: hidden; }
-    .gallery-card img {
+    .visual-stack {
+      display: grid;
+      gap: 18px;
+    }
+    .video-panel,
+    .artifact-panel {
+      overflow: hidden;
+      padding: 0;
+    }
+    .video-panel video,
+    .artifact-panel img {
       width: 100%;
       aspect-ratio: 16 / 10;
       object-fit: cover;
+      background: #030712;
     }
-    .gallery-card .caption {
-      padding: 18px 18px 20px;
+    .video-copy,
+    .artifact-copy { padding: 18px; }
+    .artifact-copy {
+      display: grid;
+      gap: 10px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      background: linear-gradient(180deg, rgba(7,17,31,0.14), rgba(7,17,31,0.48));
     }
-    .gallery-card .caption strong {
-      display: block;
-      margin-bottom: 6px;
+    .artifact-copy p,
+    .artifact-copy li { color: var(--muted); }
+    .artifact-copy ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 8px;
     }
+    .artifact-copy li::before {
+      content: "✦";
+      color: var(--gold);
+      margin-right: 10px;
+    }
+    .proof-panel h3,
+    .offer-card h3,
+    .delivery-card h3,
+    .table-card h3,
+    .feature-card h3,
+    .closing-box h2 {
+      font-size: 1.35rem;
+      line-height: 1.14;
+      margin-bottom: 12px;
+    }
+    .proof-panel p,
+    .card p,
+    .feature-card p,
+    .offer-card p,
+    .delivery-card p,
+    .table-card p,
+    .faq-answer,
+    .closing-box p,
+    .alert p { color: var(--muted); }
+
+    .grid-3,
+    .grid-4,
+    .delivery-grid,
+    .proof-grid,
+    .offer-grid,
+    .faq,
+    .summary-grid {
+      display: grid;
+      gap: 22px;
+    }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    .grid-4 { grid-template-columns: repeat(4, 1fr); }
+    .delivery-grid { grid-template-columns: repeat(2, 1fr); }
+    .proof-grid { grid-template-columns: 1.1fr 0.9fr; }
+    .offer-grid { grid-template-columns: repeat(4, 1fr); align-items: stretch; }
+    .summary-grid { grid-template-columns: repeat(2, 1fr); }
 
     .feature-card .icon {
       width: 52px;
@@ -300,43 +314,26 @@
       color: #dfcbff;
       border: 1px solid rgba(223, 203, 255, 0.16);
     }
-    .feature-card h3 {
-      font-size: 1.16rem;
-      margin-bottom: 10px;
-    }
 
-    .outcome-panel {
-      padding: 28px;
+    .alert {
+      display: none;
+      margin: 28px auto 0;
+      max-width: 920px;
+      background: linear-gradient(135deg, rgba(249,115,22,0.16), rgba(124,58,237,0.12));
     }
-    .outcome-panel h3 {
-      font-size: 1.5rem;
-      margin-bottom: 14px;
-    }
-    .outcome-list {
-      list-style: none;
-      display: grid;
-      gap: 14px;
-      margin-top: 18px;
-    }
-    .outcome-list li::before,
-    .pricing-card li::before {
-      content: "✓";
-      color: var(--accent);
-      margin-right: 10px;
-      font-weight: 800;
-    }
+    .alert.visible { display: block; }
 
-    .pricing-card {
+    .offer-card {
       display: flex;
       flex-direction: column;
       gap: 16px;
       position: relative;
       overflow: hidden;
     }
-    .pricing-card.featured {
-      border-color: rgba(246, 207, 122, 0.34);
+    .offer-card.featured {
+      border-color: rgba(244, 212, 138, 0.34);
       transform: translateY(-8px);
-      background: linear-gradient(180deg, rgba(246, 207, 122, 0.11), rgba(255,255,255,0.03));
+      background: linear-gradient(180deg, rgba(244,212,138,0.12), rgba(255,255,255,0.03));
     }
     .pill {
       display: inline-flex;
@@ -351,56 +348,26 @@
       color: #dcc8ff;
       border: 1px solid rgba(220, 200, 255, 0.16);
     }
-    .pricing-card.featured .pill {
-      background: rgba(246, 207, 122, 0.12);
-      border-color: rgba(246, 207, 122, 0.2);
+    .offer-card.featured .pill {
+      background: rgba(244, 212, 138, 0.12);
+      border-color: rgba(244, 212, 138, 0.2);
       color: var(--gold);
     }
-    .pricing-card h3 {
-      font-size: 1.4rem;
-      line-height: 1.15;
-    }
     .price {
-      font-size: 3.25rem;
-      line-height: 0.95;
+      font-size: 3.15rem;
+      line-height: 0.92;
       letter-spacing: -0.05em;
       font-weight: 900;
     }
     .price small {
-      font-size: 1rem;
+      font-size: 0.98rem;
       color: var(--muted);
       font-weight: 600;
     }
-    .pricing-card ul {
-      list-style: none;
-      display: grid;
-      gap: 10px;
-      margin: 6px 0 2px;
-    }
-    .pricing-card .btn {
-      margin-top: auto;
-      width: 100%;
-    }
-    .subtle {
-      font-size: 0.92rem;
-      color: var(--muted);
-    }
-
-    .guarantee {
-      padding: 34px;
-      text-align: center;
-      max-width: 920px;
-      margin: 0 auto;
-      background: linear-gradient(135deg, rgba(16,185,129,0.16), rgba(37,99,235,0.16));
-    }
-    .guarantee h3 {
-      font-size: 2rem;
-      margin-bottom: 10px;
-    }
+    .offer-card .btn,
+    .offer-card .btn-secondary { width: 100%; margin-top: auto; }
 
     .faq {
-      display: grid;
-      gap: 16px;
       max-width: 920px;
       margin: 0 auto;
     }
@@ -431,14 +398,9 @@
 
     .closing-box {
       text-align: center;
-      max-width: 900px;
+      max-width: 920px;
       margin: 0 auto;
       background: linear-gradient(180deg, rgba(255,255,255,0.07), rgba(255,255,255,0.025));
-    }
-    .closing-box h2 {
-      font-size: clamp(2rem, 4vw, 3rem);
-      line-height: 1.05;
-      margin-bottom: 14px;
     }
     .closing-actions {
       display: flex;
@@ -467,299 +429,292 @@
     .site-closer-input-wrap{display:grid;grid-template-columns:1fr auto;gap:10px}.site-closer-input{width:100%;padding:12px 14px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--text);font:inherit}
     .site-closer-options,.site-closer-actions{display:flex;flex-wrap:wrap;gap:10px}.site-closer-option,.site-closer-primary,.site-closer-secondary{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:10px 14px;font-weight:800;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--text);cursor:pointer}.site-closer-primary{background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#fff;border:0}
 
-    .progress-bar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 0;
-      height: 3px;
-      z-index: 120;
-      background: linear-gradient(90deg, var(--primary), var(--gold));
-    }
-    .back-to-top {
-      position: fixed;
-      right: 20px;
-      bottom: 20px;
-      width: 52px;
-      height: 52px;
-      border: 0;
-      border-radius: 999px;
-      background: linear-gradient(135deg, var(--primary), var(--primary-2));
-      color: white;
-      font-size: 1.35rem;
-      box-shadow: var(--shadow);
-      cursor: pointer;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.22s ease;
-    }
-    .back-to-top.visible {
-      opacity: 1;
-      pointer-events: auto;
+    @media (max-width: 1080px) {
+      .hero-grid,
+      .proof-grid,
+      .offer-grid,
+      .grid-4,
+      .grid-3,
+      .delivery-grid,
+      .summary-grid { grid-template-columns: 1fr; }
+      .offer-card.featured { transform: none; }
     }
 
-    @media (max-width: 980px) {
-      .hero-wrap,
-      .stats-grid,
-      .gallery,
-      .features-grid,
-      .pricing-grid,
-      .outcome-grid {
-        grid-template-columns: 1fr;
-      }
-      .pricing-card.featured { transform: none; }
-      .section { padding: 68px 0; }
-    }
-
-    @media (max-width: 640px) {
+    @media (max-width: 680px) {
       .container { width: min(var(--max), calc(100% - 20px)); }
-      .nav { padding: 14px 0; }
-      .brand strong { font-size: 0.95rem; }
-      .brand span { font-size: 0.8rem; }
-      .btn,
-      .btn-secondary { padding: 13px 18px; }
       .hero { padding: 34px 0 34px; }
-      .hero-inline-video {
-        border-radius: 22px;
-        margin-bottom: 20px;
-      }
-      .hero-visual {
-        display: flex;
-        flex-direction: column;
-      }
-      .hero-visual img {
-        aspect-ratio: 4 / 3.7;
-      }
-      .hero-overlay {
-        position: relative;
-        inset: auto;
-        margin: 0;
-        border-radius: 0 0 22px 22px;
-      }
-      .trust-strip { gap: 10px; font-size: 0.88rem; }
-      .glass,
+      .section { padding: 64px 0; }
+      .hero-note,
+      .alert,
+      .card,
       .feature-card,
-      .pricing-card,
+      .offer-card,
       .closing-box,
-      .guarantee { padding: 22px; }
-      .back-to-top {
-        right: 14px;
-        bottom: 14px;
-        width: 48px;
-        height: 48px;
-      }
+      .proof-panel,
+      .delivery-card,
+      .table-card { padding: 22px; }
+      .btn,
+      .btn-secondary,
+      .btn-ghost { width: 100%; }
+      .nav { align-items: flex-start; }
     }
   </style>
 </head>
 <body>
-  <div class="progress-bar" id="progress-bar"></div>
-
   <header class="header">
     <div class="container nav">
       <a href="#top" class="brand">
         <strong>Idea2Creation</strong>
-        <span>AI Super Agent System</span>
+        <span>I2C Verified 5A</span>
       </a>
-      <a href="#pricing" class="btn">See Pricing</a>
+      <a href="#offers" class="btn">Choose Your Offer</a>
     </div>
   </header>
 
   <main id="top">
     <section class="hero">
-      <div class="container hero-wrap">
+      <div class="container hero-grid">
         <div>
-          <div class="eyebrow">Idea to Creation • The Self Made Money Plan</div>
-          <h1>Just tell it what to build in your own words using a secretly little known way.</h1>
-          <p class="lead">Idea2Creation gives you a complete system for moving from raw idea to product, sales process, delivery, and scale using specialized AI agents and practical workflows. Instead of trying to do everything manually, you get a framework designed to help you build smarter, launch faster, and operate with far less friction.</p>
-
-          <div class="hero-inline-video">
-            <video controls autoplay muted loop playsinline preload="metadata" poster="./selfmademoney-plan-1.png" aria-label="Idea2Creation header video">
-              <source src="./media/idea2creation-header-video.mp4" type="video/mp4" />
-              Your browser does not support the video tag.
-            </video>
-          </div>
+          <div class="eyebrow">Proof-first AI commerce framework</div>
+          <h1>Build AI systems that can sell, settle, and prove every critical action.</h1>
+          <p class="lead">I2C Verified 5A is the Idea2Creation framework for founders, operators, consultants, and technical builders who need AI offers to move beyond hype and into verified checkout, delivery, and trust-sensitive execution.</p>
 
           <div class="hero-actions">
-            <a href="#pricing" class="btn">Get Instant Access</a>
-            <a href="#inside" class="btn-secondary">See What You Get</a>
+            <a href="/api/create-checkout-session?product=ebook" class="btn">Get the Full Ebook — $39</a>
+            <a href="#offers" class="btn-secondary">See all 4 entry points</a>
           </div>
 
           <div class="trust-strip">
-            <span>🔒 Secure Stripe checkout</span>
-            <span>🤖 9-agent business architecture</span>
-            <span>📘 Complete implementation guide</span>
+            <span>🔒 Stripe-first USD checkout</span>
+            <span>🧾 Verified proof before fulfillment</span>
+            <span>⚙️ Built for checkout, delivery, and operator trust</span>
           </div>
 
-          <div class="timer">⏰ Current pricing live for <span id="countdown-timer">23:59:59</span></div>
-        </div>
-
-        <div class="hero-visual">
-          <img src="./selfmademoney-plan-1.png" alt="Idea2Creation hero visual" />
-          <div class="hero-overlay">
-            <strong>Tell it what you want to build</strong>
-            <p>Create, validate, package, market, search, and create any type of niche idea, with a system designed around specialized AI roles and skills instead of scattered guesswork.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-tight">
-      <div class="container stats-grid">
-        <article class="glass">
-          <strong>From ideas to creation</strong>
-          <p>Stop collecting random concepts. Start using a process that helps you turn good ideas into real offers people can buy.</p>
-        </article>
-        <article class="glass">
-          <strong>From solo chaos to structured systems</strong>
-          <p>Use specialized agentic roles to break the business into functions so creative, they are unique to you, Agents cover marketing, and delivery feel more organized.</p>
-        </article>
-        <article class="glass">
-          <strong>From slow manual work to MASSIVE leverage</strong>
-          <p>Automate major parts of your workflow so you can focus more on decisions, testing, and growth.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="inside" class="section">
-      <div class="container">
-        <h2 class="section-title">What’s inside Idea2Creation</h2>
-        <p class="section-copy">This is positioned as a complete system, not just imagination or inspiration. It brings together strategy, implementation, workflows, skills, templates, and an Openclaw agent setup, completely structured to help you ramp up and build with more speed and consistency, while the AI starts to learn from your prompting.</p>
-
-        <div class="features-grid">
-          <article class="feature-card">
-            <div class="icon">🤖</div>
-            <h3>9-agent skilled team blueprint</h3>
-            <p>Use a specialized agent architecture so different business and technical functions can be handled with clearer roles and less mental overload.</p>
-          </article>
-          <article class="feature-card">
-            <div class="icon">🧪</div>
-            <h3>Idea validation before you waste time</h3>
-            <p>Learn how to surface stronger opportunities first, so you are not building products nobody actually wants.</p>
-          </article>
-          <article class="feature-card">
-            <div class="icon">🚀</div>
-            <h3>Creation, launch, and oversea sales funnel workflows</h3>
-            <p>Move from concept to creation, content, sales pages, full websites, checkout setup, delivery, and optimization with a more connected process.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-tight">
-      <div class="container">
-        <h2 class="section-title">Built around practical implementation</h2>
-        <p class="section-copy">The PDF positions this as an action-focused system with guides, examples, templates, and exercises — the kind of material that helps buyers actually do the work instead of just feeling motivated for fifteen minutes.</p>
-
-        <div class="gallery">
-          <article class="gallery-card">
-            <img src="./selfmademoney-plan-1.png" alt="Idea2Creation image 1" />
-            <div class="caption">
-              <strong>Clear system thinking</strong>
-              <p>Use this model as leverage inside a business process instead of as a novelty tool with no structure.</p>
-            </div>
-          </article>
-          <article class="gallery-card">
-            <img src="./selfmademoney-plan-2.png" alt="Idea2Creation image 2" />
-            <div class="caption">
-              <strong>Faster product creation</strong>
-              <p>Reduce friction in turning raw ideas into sellable digital products, assets, and launch materials, even 3-D printing can be implemented here.</p>
-            </div>
-          </article>
-          <article class="gallery-card">
-            <img src="./selfmademoney-plan-3.png" alt="Idea2Creation image 3" />
-            <div class="caption">
-              <strong>Business operations with leverage</strong>
-              <p>Support your marketing, delivery, and scaling efforts with a more repeatable workflow.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container outcome-grid">
-        <div class="glass outcome-panel">
-          <h3>We want our model to be the most used by entrepenuers</h3>
-          <p>Idea2Creation is for the common citizen, who is tired of bouncing between disconnected tools, half-finished ideas, and manual grind. It reframes them from “doing everything alone” into running a smarter, more structured digital operation.</p>
-          <ul class="outcome-list">
-            <li>From overwhelmed solo operator to orchestrator of an AI digital team</li>
-            <li>From random ideas to more validated opportunities</li>
-            <li>From slow manual building to systematic product creation</li>
-            <li>From scattered selling attempts to a more integrated business workflow</li>
-          </ul>
-        </div>
-
-        <div class="glass outcome-panel">
-          <h3>Why should you buy?</h3>
-          <ul class="outcome-list">
-            <li>A complete guide instead of vague inspiration</li>
-            <li>Step-by-step workflows they can actually follow</li>
-            <li>Templates, examples, and implementation support</li>
-            <li>A premium system built around action, not theory</li>
-            <li>A modern angle on AI, automation, and digital products</li>
-            <li>A faster path from idea to sellable offer</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="pricing" class="section">
-      <div class="container">
-        <h2 class="section-title">Choose your access level</h2>
-        <p class="section-copy">Today’s page is focused on one clear path. Each button below starts a secure Stripe checkout session through your server, so buyers are routed into verified post-purchase delivery instead of a public file link. The current offer is a <strong>$786 today only</strong> discounted access point for the full premium path.</p>
-
-        <div class="pricing-grid">
-          <article class="pricing-card featured">
-            <span class="pill">Today Only Discount</span>
-            <h3>Premium Idea2Creation Access</h3>
-            <div class="price">$786 <small>today only</small></div>
-            <p>Full setup, full-year Hostinger VPS path, OpenClaw container setup, premium skills package, and the complete Idea2Creation system.</p>
+          <article class="hero-note">
+            <strong>What buyers get immediately</strong>
             <ul>
-              <li>Instructions and video training included</li>
-              <li>1 included 30-minute consultation</li>
-              <li>The Selfmademoney Plan ebook 2026 HOT!</li>
-              <li>Full brand-license package included</li>
-              <li>75% off Agentic Dominance package</li>
+              <li>Flagship ebook manuscript covering the full 5A + Verified framework</li>
+              <li>Offer and pricing architecture for the $39 / $27 / $17 / $9 ladder</li>
+              <li>Checkout, delivery, and proof-first fulfillment copy</li>
             </ul>
-            <a class="btn" href="/api/create-checkout-session?product=empire">Get the $786 today only discount</a>
-            <div class="subtle">This page now routes buyers into the strongest full-access path instead of splitting attention across lower price points.</div>
+          </article>
+        </div>
+
+        <div class="visual-stack">
+          <article class="video-panel">
+            <video controls autoplay muted loop playsinline preload="metadata" poster="./media/idea2creation-ai-launch-engine.png" aria-label="I2C visual overview">
+              <source src="./media/idea2creation-header-video.mp4" type="video/mp4" />
+            </video>
+            <div class="video-copy">
+              <strong>Most AI offers can generate. Very few can verify.</strong>
+              <p>The premium difference is proof: payment state, fulfillment state, operator clarity, and safer release logic when money or access changes hands.</p>
+            </div>
+          </article>
+
+          <article class="artifact-panel">
+            <img src="./media/idea2creation-ai-launch-engine.png" alt="Idea2Creation AI Launch Engine visual artifact" loading="eager" />
+            <div class="artifact-copy">
+              <strong>The new I2C launch-engine artifact is now part of the page story.</strong>
+              <p>Placed here as a premium visual proof layer so buyers immediately see the systemized launch architecture behind the 5A + Verified framework.</p>
+              <ul>
+                <li>High-resolution 1536×1024 source retained for clean desktop presentation</li>
+                <li>Responsive crop keeps the artwork sharp without forcing oversized layout shifts</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="proof-panel">
+            <h3>Why this lands differently</h3>
+            <ul class="proof-list">
+              <li>Agentic systems with guardrails instead of vague prompt talk</li>
+              <li>Stripe-first checkout with clean paths for future XRP / XLM request flows</li>
+              <li>Delivery rules that do not fake payment completion</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="alert" id="checkout-alert" role="status" aria-live="polite">
+          <strong>Checkout was cancelled.</strong>
+          <p>No problem — your order was not completed. You can review the offer stack below and restart when you're ready.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container grid-3">
+        <article class="card">
+          <h3>The core problem</h3>
+          <p>The fastest way to lose trust is to automate what you cannot verify. Most AI systems break the moment they touch payment, wallets, gated access, or fulfillment release.</p>
+        </article>
+        <article class="card">
+          <h3>The commercial fix</h3>
+          <p>I2C Verified 5A gives you an operator-grade framework for building AI products that can act, report, and prove what happened before delivery is released.</p>
+        </article>
+        <article class="card">
+          <h3>The buyer outcome</h3>
+          <p>Sell with cleaner checkout messaging, stronger fulfillment discipline, and a more premium trust story than generic AI ebook offers.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="framework">
+      <div class="container">
+        <h2 class="section-title">The fixed framework: 5A + Verified</h2>
+        <p class="section-copy">The five A’s define capability. Verified defines trust. This page is now aligned to the actual I2C Verified 5A asset stack in this repo.</p>
+
+        <div class="grid-3">
+          <article class="feature-card">
+            <div class="icon">🎯</div>
+            <h3>Agentic + Autonomous</h3>
+            <p>Move toward a defined commercial objective while staying inside approved boundaries.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon">🤝</div>
+            <h3>Augmented + Analytic</h3>
+            <p>Pair human judgment with state-aware systems that interpret what is true before execution or release.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon">✅</div>
+            <h3>Automated + Verified</h3>
+            <p>Run repeatable workflows, then require proof before any financial or security-sensitive step is treated as complete.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight" id="assets">
+      <div class="container proof-grid">
+        <article class="delivery-card">
+          <img src="./media/idea2creation-ai-launch-engine.png" alt="Idea2Creation AI Launch Engine artifact overview" style="width:100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 18px; border: 1px solid rgba(255,255,255,0.08); margin-bottom: 18px;" loading="lazy" />
+          <h3>Repo-backed deliverables included</h3>
+          <ul class="summary-list">
+            <li>Full ebook manuscript</li>
+            <li>Landing page content and premium positioning</li>
+            <li>Checkout copy and payment-state microcopy</li>
+            <li>Delivery structure and fulfillment rules</li>
+          </ul>
+        </article>
+        <article class="table-card">
+          <h3>Payment positioning</h3>
+          <p><strong>Primary checkout:</strong> USD via Stripe.</p>
+          <p><strong>Optional path:</strong> request-based XRP / XRPL or XLM / Stellar support only after those rails are actually configured.</p>
+          <p><strong>Rule:</strong> no fake wallet details, placeholder payment links, or fulfillment before verified payment confirmation.</p>
+          <p><strong>New artifact use:</strong> this launch-engine visual now anchors both the main sales story and the affiliate-facing presentation.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="offers">
+      <div class="container">
+        <h2 class="section-title">Choose your starting point</h2>
+        <p class="section-copy">The flagship offer is the $39 full ebook. The three lower-priced entries are now wired as real product options so Vercel deployment can serve the right secure download path from the repo.</p>
+
+        <div class="offer-grid">
+          <article class="offer-card featured">
+            <span class="pill">Primary offer</span>
+            <h3>I2C Verified 5A Ebook</h3>
+            <div class="price">$39 <small>flagship</small></div>
+            <p>The complete proof-first framework for building AI systems that can market, sell, coordinate, settle, and verify critical actions.</p>
+            <ul>
+              <li>Full premium manuscript</li>
+              <li>5A + Verified framework breakdown</li>
+              <li>Revenue, checkout, and fulfillment positioning</li>
+            </ul>
+            <a class="btn" href="/api/create-checkout-session?product=ebook">Get the Full Ebook</a>
+          </article>
+
+          <article class="offer-card">
+            <span class="pill">Implementation</span>
+            <h3>Verified Rails Builder Pack</h3>
+            <div class="price">$27 <small>builder</small></div>
+            <p>A faster implementation-minded package for buyers who care most about the rollout layer.</p>
+            <ul>
+              <li>Verified rails guide</li>
+              <li>Delivery flow logic</li>
+              <li>Operator review prompts</li>
+            </ul>
+            <a class="btn-secondary" href="/api/create-checkout-session?product=builder-pack">Choose Builder Pack</a>
+          </article>
+
+          <article class="offer-card">
+            <span class="pill">Fast entry</span>
+            <h3>5A Fast-Start Playbook</h3>
+            <div class="price">$17 <small>quick start</small></div>
+            <p>Define your audience, offer, CTA, proof requirements, and rail choices in one focused work session.</p>
+            <ul>
+              <li>Condensed framework</li>
+              <li>Action prompts</li>
+              <li>Simple monetization path</li>
+            </ul>
+            <a class="btn-secondary" href="/api/create-checkout-session?product=playbook">Start with the Playbook</a>
+          </article>
+
+          <article class="offer-card">
+            <span class="pill">Tripwire</span>
+            <h3>Verified Proof Checklist</h3>
+            <div class="price">$9 <small>tactical</small></div>
+            <p>A tight checklist designed to stop the most expensive mistake in AI commerce: releasing value before proof exists.</p>
+            <ul>
+              <li>One-page proof-first checks</li>
+              <li>Mismatch prompts</li>
+              <li>Upgrade path into the full framework</li>
+            </ul>
+            <a class="btn-secondary" href="/api/create-checkout-session?product=checklist">Grab the Checklist</a>
           </article>
         </div>
       </div>
     </section>
 
     <section class="section-tight">
-      <div class="container">
-        <div class="guarantee">
-          <h3>There is only 1 way to properly align with AI</h3>
-          <p>We must simply dominate.</p>
-        </div>
+      <div class="container delivery-grid">
+        <article class="delivery-card">
+          <h3>What the buyer experience is designed to do</h3>
+          <ul>
+            <li>Guide the buyer into the right product tier</li>
+            <li>Use Stripe as the clean default checkout path</li>
+            <li>Lock fulfillment until the payment state is verified</li>
+            <li>Release only the product that matches the paid tier</li>
+          </ul>
+        </article>
+        <article class="delivery-card">
+          <h3>What this site deliberately does not do</h3>
+          <ul>
+            <li>Expose the paid file as a public direct link</li>
+            <li>Pretend crypto rails are live before configuration exists</li>
+            <li>Claim payment success from a button click or redirect alone</li>
+            <li>Publish fake wallet details or unsupported settlement claims</li>
+          </ul>
+        </article>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="faq">
       <div class="container">
-        <h2 class="section-title">Questions buyers may ask before they click</h2>
+        <h2 class="section-title">Questions buyers ask before they click</h2>
         <div class="faq">
           <div class="faq-item">
-            <button class="faq-question">What is Idea2Creation actually helping me do? <span>+</span></button>
-            <div class="faq-answer">It is designed to help you move from idea to validated digital offer, then into creation, marketing, sales, and delivery using specialized AI agents and business workflows.</div>
+            <button class="faq-question" type="button">What is I2C Verified 5A actually helping me build? <span>+</span></button>
+            <div class="faq-answer">A proof-first AI system that can guide offers, checkout, delivery, and operator decisions without pretending state is complete before proof exists.</div>
           </div>
           <div class="faq-item">
-            <button class="faq-question">Is this only theory, or is there implementation inside it? <span>+</span></button>
-            <div class="faq-answer">The PDF positions it as a practical system with workflows, templates, examples, and exercises — not just surface-level motivation.</div>
+            <button class="faq-question" type="button">Is Stripe the only payment option? <span>+</span></button>
+            <div class="faq-answer">Stripe is the primary live USD path. XRP / XRPL and XLM / Stellar are positioned only as request-based future rails until verified payment instructions are actually configured.</div>
           </div>
           <div class="faq-item">
-            <button class="faq-question">Are the page images included and working? <span>+</span></button>
-            <div class="faq-answer">Yes. The three project images are referenced directly from the local PNG files in this package and load from the same folder as the page.</div>
+            <button class="faq-question" type="button">What happens after purchase? <span>+</span></button>
+            <div class="faq-answer">Stripe redirects to the local thank-you page with a checkout session ID. That page unlocks a secure download URL only after the server verifies payment state, tier, and amount.</div>
           </div>
           <div class="faq-item">
-            <button class="faq-question">Why is the page focused on the $786 offer now? <span>+</span></button>
-            <div class="faq-answer">The page is now intentionally centered on the strongest full-access path so buyers see one clear premium offer instead of being split between multiple lower-price choices.</div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question">Where do buyers download the PDF after purchase? <span>+</span></button>
-            <div class="faq-answer">The site now includes a local thank-you/download page at <code>thank-you.html</code> that expects a verified Stripe session ID and then unlocks a secure server-side download route for the PDF.</div>
+            <button class="faq-question" type="button">What does each lower-tier product deliver? <span>+</span></button>
+            <div class="faq-answer">
+              <ul>
+                <li>$27 Builder Pack: implementation and delivery flow guidance</li>
+                <li>$17 Playbook: condensed action plan and prompt path</li>
+                <li>$9 Checklist: tactical proof-first review sheet</li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
@@ -768,11 +723,11 @@
     <section class="section-tight">
       <div class="container">
         <div class="closing-box">
-          <h2>From idea to income potential — with a system behind it.</h2>
-          <p>Idea2Creation is more than another digital product,(its actually saas) this page now tells the bigger story: a complete AI-powered business framework that helps buyers move faster, think clearer, and build with more leverage.</p>
+          <h2>If your AI offer touches money, access, or trust, build it with proof.</h2>
+          <p>Start simple. Sell clearly. Verify everything that matters. This repo now ships the landing page, checkout routes, secure delivery logic, and product assets together as one Vercel-ready package.</p>
           <div class="closing-actions">
-            <a href="/api/create-checkout-session?product=empire" class="btn">Get the $786 today only discount</a>
-            <a href="#top" class="btn-secondary">Back to top</a>
+            <a href="/api/create-checkout-session?product=ebook" class="btn">Get the Full Ebook — $39</a>
+            <a href="#offers" class="btn-secondary">Compare all offers</a>
           </div>
         </div>
       </div>
@@ -780,11 +735,11 @@
   </main>
 
   <button class="site-closer-toggle" id="site-closer-toggle" type="button">Need help choosing?</button>
-  <aside class="site-closer" id="site-closer" aria-label="Idea2Creation offer helper">
+  <aside class="site-closer" id="site-closer" aria-label="I2C offer helper">
     <div class="site-closer-header">
       <div>
-        <strong>Idea2Creation Offer Helper</strong>
-        <p>Type what you want most and I’ll point you to the best starting path.</p>
+        <strong>I2C Offer Helper</strong>
+        <p>Tell me what you want most and I’ll point you to the cleanest starting path.</p>
       </div>
       <button class="site-closer-close" id="site-closer-close" type="button" aria-label="Close">×</button>
     </div>
@@ -796,18 +751,17 @@
       </div>
       <div class="site-closer-options" id="site-closer-options"></div>
       <div class="site-closer-actions" id="site-closer-actions"></div>
-      <div class="site-closer-note">Right now the page is focused on one clear premium path: the $786 today only discount.</div>
+      <div class="site-closer-note">USD via Stripe is live. Crypto rails stay request-based until configured and verified.</div>
     </div>
   </aside>
 
   <footer class="footer">
     <div class="container">
-      <p>© 2026 Idea2Creation. All rights reserved.</p>
-      <p style="margin-top: 10px;">We stand behind our no questions asked 30 day money backed guarantee for the $786 package.</p>
+      <p>© <span id="year"></span> Idea2Creation. All rights reserved.</p>
+      <p style="margin-top: 10px;">Proof first. Delivery second. Claims last.</p>
     </div>
   </footer>
 
-  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
   <script src="sales_page.js"></script>
   <script src="site-closer.js"></script>
 </body>
