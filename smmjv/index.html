@@ -249,12 +249,72 @@
       object-position: center top;
     }
 
+    .hero-visual picture {
+      display: block;
+    }
+
     .hero-overlay {
       margin: 0;
       padding: 18px;
       border-top: 1px solid rgba(255,255,255,0.08);
       background: rgba(6,11,20,0.78);
       backdrop-filter: blur(16px);
+    }
+
+    .hero-overlay strong {
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .overlay-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 12px 0;
+    }
+
+    .overlay-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.1);
+      background: rgba(255,255,255,0.04);
+      color: var(--white);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .overlay-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      margin: 14px 0 0;
+      padding: 0;
+    }
+
+    .overlay-list li::before {
+      content: "✦";
+      color: #fde68a;
+      margin-right: 10px;
+      font-weight: 900;
+    }
+
+    .artifact-detail {
+      display: grid;
+      gap: 16px;
+    }
+
+    .artifact-caption {
+      padding: 16px 18px;
+      border-radius: 18px;
+      border: 1px solid rgba(59,130,246,0.16);
+      background: linear-gradient(135deg, rgba(59,130,246,0.1), rgba(251,191,36,0.08));
+    }
+
+    .artifact-caption strong {
+      display: block;
+      margin-bottom: 6px;
     }
 
     .counter {
@@ -521,10 +581,21 @@
           </div>
 
           <div class="hero-visual">
-            <img src="../media/idea2creation-ai-launch-engine.png" alt="Idea2Creation AI Launch Engine visual artifact" loading="eager" />
+            <picture>
+              <source srcset="../media/idea2creation-ai-launch-engine.webp" type="image/webp" />
+              <img src="../media/idea2creation-ai-launch-engine.png" alt="Idea2Creation AI Launch Engine visual artifact" loading="eager" width="1536" height="1024" />
+            </picture>
             <div class="hero-overlay">
-              <strong>New visual anchor for the JV story</strong>
-              <p>This updated launch-engine artifact gives affiliates a cleaner visual proof of the system behind the funnel, helping the page feel more premium, more structured, and more promotion-ready.</p>
+              <strong>Visual proof that this is a system, not a random launch page</strong>
+              <p>The new artifact now reinforces the whole affiliate pitch: cleaner architecture, stronger premium feel, and a more believable backend story before a partner even studies the payout table.</p>
+              <div class="overlay-pills">
+                <span class="overlay-pill">Premium system framing</span>
+                <span class="overlay-pill">Fast visual trust</span>
+              </div>
+              <ul class="overlay-list">
+                <li>Shows a more serious operating model behind the funnel</li>
+                <li>Makes the JV page feel coordinated with the main Idea2Creation brand</li>
+              </ul>
             </div>
           </div>
         </div>
@@ -599,7 +670,7 @@
             <p class="section-copy">The Selfmademoney Plan is built to help buyers grow ideas into offers, assets, systems, and income paths faster. When they step in, they are not just buying theory — they are getting the tools, positioning, and brand-ready leverage to move those ideas forward with AI.</p>
           </div>
           <div class="video-shell">
-            <video controls autoplay muted loop playsinline preload="metadata" poster="../media/idea2creation-ai-launch-engine.png" aria-label="The Selfmademoney Plan JV promo video">
+            <video controls autoplay muted loop playsinline preload="metadata" poster="../media/idea2creation-ai-launch-engine.webp" aria-label="The Selfmademoney Plan JV promo video">
               <source src="../media/idea2creation-hero.mp4" type="video/mp4" />
               Your browser does not support the video tag.
             </video>
@@ -717,11 +788,20 @@
           <div class="asset"><strong>Modern luxury styling</strong><p class="note">Matte black, gold, white, and deep blue gradients keep it premium instead of looking cheap or noisy.</p></div>
           <div class="asset"><strong>Sticky mobile action bar</strong><p class="note">The primary action stays visible on mobile so traffic does not lose momentum while scrolling.</p></div>
         </div>
-        <div class="hero-visual" style="margin-top:22px; max-width: 920px; margin-inline:auto;">
-          <img src="../media/idea2creation-ai-launch-engine.png" alt="Idea2Creation AI Launch Engine artifact detail" loading="lazy" />
-          <div class="hero-overlay">
-            <strong>High-resolution artifact placement</strong>
-            <p>The full 1536×1024 asset is preserved and responsively framed so the JV page gets the new creative without softening or stretching the image.</p>
+        <div class="artifact-detail" style="margin-top:22px; max-width: 920px; margin-inline:auto;">
+          <div class="hero-visual">
+            <picture>
+              <source srcset="../media/idea2creation-ai-launch-engine.webp" type="image/webp" />
+              <img src="../media/idea2creation-ai-launch-engine.png" alt="Idea2Creation AI Launch Engine artifact detail" loading="lazy" width="1536" height="1024" />
+            </picture>
+            <div class="hero-overlay">
+              <strong>High-resolution artifact placement</strong>
+              <p>The original PNG master stays intact, while the page now serves a lighter web asset where supported so the JV page feels faster without sacrificing crispness.</p>
+            </div>
+          </div>
+          <div class="artifact-caption">
+            <strong>Consistency upgrade</strong>
+            <p class="note">Using the same launch-engine creative in the hero, video poster, and asset recap gives partners one stronger mental picture of the offer before they start planning promo angles.</p>
           </div>
         </div>
       </div>

@@ -236,7 +236,7 @@
       padding: 0;
     }
     .video-panel video,
-    .artifact-panel img {
+    .artifact-media img {
       width: 100%;
       aspect-ratio: 16 / 10;
       object-fit: cover;
@@ -249,6 +249,61 @@
       gap: 10px;
       border-top: 1px solid rgba(255,255,255,0.08);
       background: linear-gradient(180deg, rgba(7,17,31,0.14), rgba(7,17,31,0.48));
+    }
+    .artifact-kicker {
+      color: var(--gold);
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .artifact-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 4px;
+    }
+    .artifact-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      color: var(--text);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+    .artifact-highlight {
+      padding: 14px 16px;
+      border-radius: 18px;
+      border: 1px solid rgba(124, 58, 237, 0.24);
+      background: linear-gradient(135deg, rgba(124,58,237,0.14), rgba(37,99,235,0.1));
+    }
+    .artifact-highlight strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 0.96rem;
+    }
+    .artifact-frame {
+      overflow: hidden;
+      border-radius: 18px;
+      border: 1px solid rgba(255,255,255,0.08);
+      background: rgba(3, 7, 18, 0.7);
+      margin-bottom: 18px;
+    }
+    .artifact-frame img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+    .artifact-frame figcaption {
+      padding: 14px 16px;
+      color: var(--muted);
+      font-size: 0.95rem;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
     }
     .artifact-copy p,
     .artifact-copy li { color: var(--muted); }
@@ -502,7 +557,7 @@
 
         <div class="visual-stack">
           <article class="video-panel">
-            <video controls autoplay muted loop playsinline preload="metadata" poster="./media/idea2creation-ai-launch-engine.png" aria-label="I2C visual overview">
+            <video controls autoplay muted loop playsinline preload="metadata" poster="./media/idea2creation-ai-launch-engine.webp" aria-label="I2C visual overview">
               <source src="./media/idea2creation-header-video.mp4" type="video/mp4" />
             </video>
             <div class="video-copy">
@@ -512,13 +567,25 @@
           </article>
 
           <article class="artifact-panel">
-            <img src="./media/idea2creation-ai-launch-engine.png" alt="Idea2Creation AI Launch Engine visual artifact" loading="eager" />
+            <picture class="artifact-media">
+              <source srcset="./media/idea2creation-ai-launch-engine.webp" type="image/webp" />
+              <img src="./media/idea2creation-ai-launch-engine.png" alt="Idea2Creation AI Launch Engine visual artifact" loading="eager" width="1536" height="1024" />
+            </picture>
             <div class="artifact-copy">
-              <strong>The new I2C launch-engine artifact is now part of the page story.</strong>
-              <p>Placed here as a premium visual proof layer so buyers immediately see the systemized launch architecture behind the 5A + Verified framework.</p>
+              <span class="artifact-kicker">Launch-engine proof layer</span>
+              <strong>The new artifact now works like a system map, not just decoration.</strong>
+              <p>Placed directly in the hero stack so visitors see the structure behind the offer: idea intake, operator logic, checkout flow, fulfillment guardrails, and proof-sensitive release decisions.</p>
+              <div class="artifact-badges">
+                <span class="artifact-badge">1536×1024 master retained</span>
+                <span class="artifact-badge">Web-optimized delivery added</span>
+              </div>
+              <div class="artifact-highlight">
+                <strong>Why this improves conversion</strong>
+                <p>It makes the framework feel engineered and real before the buyer reaches pricing, which supports premium positioning without adding noise to the funnel.</p>
+              </div>
               <ul>
-                <li>High-resolution 1536×1024 source retained for clean desktop presentation</li>
-                <li>Responsive crop keeps the artwork sharp without forcing oversized layout shifts</li>
+                <li>High-resolution PNG master stays in the repo for future creative reuse</li>
+                <li>Responsive crop keeps the artifact sharp without forcing oversized layout shifts</li>
               </ul>
             </div>
           </article>
@@ -587,7 +654,13 @@
     <section class="section-tight" id="assets">
       <div class="container proof-grid">
         <article class="delivery-card">
-          <img src="./media/idea2creation-ai-launch-engine.png" alt="Idea2Creation AI Launch Engine artifact overview" style="width:100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 18px; border: 1px solid rgba(255,255,255,0.08); margin-bottom: 18px;" loading="lazy" />
+          <figure class="artifact-frame">
+            <picture class="artifact-media">
+              <source srcset="./media/idea2creation-ai-launch-engine.webp" type="image/webp" />
+              <img src="./media/idea2creation-ai-launch-engine.png" alt="Idea2Creation AI Launch Engine artifact overview" loading="lazy" width="1536" height="1024" />
+            </picture>
+            <figcaption>The same artifact now supports both the hero promise and the deliverables section, giving the page one consistent visual language from top to CTA.</figcaption>
+          </figure>
           <h3>Repo-backed deliverables included</h3>
           <ul class="summary-list">
             <li>Full ebook manuscript</li>
